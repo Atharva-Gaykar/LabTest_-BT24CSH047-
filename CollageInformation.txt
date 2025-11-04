@@ -1,0 +1,7 @@
+College Name: Indian Institute of Information Technology, Nagpur
+Roll Number: BT24CSH047
+Student Name: Atharva
+Department: Computer Science and Engineering
+Program: B.Tech in Computer Science
+Interests: Artificial Intelligence, Machine Learning, System Programming
+Location: Nagpur, Maharashtra, India
